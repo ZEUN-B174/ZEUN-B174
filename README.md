@@ -18,6 +18,13 @@ class ZEUN:
 프로그래밍을 배우는 평범한 대학생입니다. 개인적으로는 렌파이 게임 두 개를 만드는 중입니다. ~~이전 프로젝트는 결국 던졌습니다~~<br>
 네? 아래에 이상한 게 있다고요? 에이 잘못 보신거겠죠...
 
+## 웹사이트
+| 설명 | 링크 |
+| :----: | :---- |
+| 본진 | 비어있음(사유: 내 웹페이지를 만들 생각을 못 함) |
+| 자작 인터프리터 | https://zeun-b174.github.io/Lustyx/ |
+| 자작곡 채널 | https://zeun-b174.github.io/ZASARI-24EDO/ |
+
 <!---
 ZEUN-B174/ZEUN-B174 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
