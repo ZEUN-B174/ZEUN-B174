@@ -23,7 +23,7 @@ class ZEUN:
 ## 웹사이트
 | 설명 | 링크 |
 | :----: | :---- |
-| 본진 | 비어있음(사유: 내 웹페이지를 만들 생각을 못 함) |
+| 본진 | https://zeun-b174.github.io/ |
 | 자작 인터프리터 | https://zeun-b174.github.io/Lustyx/ |
 | 자작곡 채널 | https://zeun-b174.github.io/ZASARI-24EDO/ |
 
