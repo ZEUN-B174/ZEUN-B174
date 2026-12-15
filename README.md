@@ -4,11 +4,13 @@ from dataclasses import dataclass, field
 
 @dataclass
 class ZEUN:
-    name = "제언"
-    major = "컴퓨터공학"
-    mbti = "INFP"
-    interests = ["프로그래밍", "게임 개발", "붕괴: 스타레일"]
-    skills = ["Python", "Ren'Py"]
+    name: str = "제언"
+    major: str = "컴퓨터공학"
+    mbti: str = "INFP"
+    interests: list[str] = field(
+        default_factory=lambda: ["프로그래밍", "게임 개발", "붕괴: 스타레일"]
+    )
+    skills: list[str] = field(default_factory=lambda: ["Python", "Ren'Py"])
 
     def status(self) -> str:
         return "하라는 공부는 안 하고 안티그래비티로 바이브 코딩 하는 중"
